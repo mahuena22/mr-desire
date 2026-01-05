@@ -1,0 +1,257 @@
+Créer une page d’accueil (Home) pour un site de campagne politique, en reproduisant fidèlement le design, la structure, les sections et l’expérience utilisateur du template Politicx – Home One (Webflow).
+
+🧱 1. Stack technique obligatoire
+
+Framework : Next.js (App Router)
+
+Styling : Tailwind CSS
+
+Animations : Framer Motion
+
+Icônes : Lucide-react
+
+Images : placeholders optimisés (next/image)
+
+Code propre, structuré, réutilisable (components)
+
+🧭 2. Structure globale de la page (ordre strict)
+🔹 HEADER / NAVBAR (sticky)
+
+Logo à gauche (nom du candidat ou mouvement)
+
+Menu horizontal avec liens :
+
+Home
+
+About
+
+Issues
+
+Events
+
+Community
+
+Blog
+
+Contact
+
+Bouton CTA visible : “Donate Now”
+
+Fond clair, texte sombre
+
+Animation légère au scroll (shadow + slide)
+
+🔹 HERO SECTION (section principale)
+
+Layout 2 colonnes
+
+Gauche :
+
+Petit badge ou texte secondaire (ex : “Vote & Support”)
+
+Gros titre impactant (H1)
+
+Paragraphe descriptif (mission / vision politique)
+
+Bouton principal : JOIN THE CAMPAIGN
+
+Bouton secondaire : LEARN MORE
+
+Droite :
+
+Grande image du candidat
+
+Éléments décoratifs (formes, fond abstrait)
+
+Hauteur plein écran (min-h-screen)
+
+Typographie forte et politique
+
+Animation d’entrée (fade + slide)
+
+🔹 DONATION / FUNDRAISING BAR
+
+Bande horizontale pleine largeur
+
+Texte : “We have raised $50M so far”
+
+Barre de progression animée
+
+Bouton Donate
+
+Fond contrasté (bleu foncé / rouge politique)
+
+🔹 STATISTICS SECTION
+
+4 cartes statistiques alignées :
+
+Total Donations
+
+Volunteers
+
+Campaigns
+
+Projects Done
+
+Chiffres grands et animés (count up)
+
+Icône + titre + valeur
+
+Fond clair
+
+🔹 ISSUES / PRIORITIES SECTION
+
+Titre central : “Our Main Priorities”
+
+Grille de 4 cartes :
+
+Economic Empowerment
+
+Quality Education
+
+Healthcare Support
+
+Social Services
+
+Chaque carte contient :
+
+Icône
+
+Titre
+
+Description courte
+
+Hover effect (élévation + couleur)
+
+🔹 ABOUT / MESSAGE DU CANDIDAT
+
+Image à gauche
+
+Texte à droite :
+
+Titre fort
+
+Message personnel du candidat
+
+Signature ou nom
+
+Design sobre et crédible
+
+🔹 CALL TO ACTION – JOIN CAMPAIGN
+
+Fond coloré
+
+Texte centré :
+
+“Join us to build a better future”
+
+Bouton large Become a Volunteer
+
+🔹 BLOG / NEWS SECTION
+
+Titre : Latest News & Updates
+
+3 cartes d’articles :
+
+Image
+
+Date
+
+Titre
+
+Extrait
+
+Lien “Read More”
+
+Cartes responsives
+
+🔹 TEAM / SUPPORTERS (optionnel mais présent)
+
+Avatars ou photos
+
+Rôle + nom
+
+Layout en grille
+
+Animation hover
+
+🔹 NEWSLETTER / DONOR CTA
+
+Texte :
+“Would you like to become one of our donors?”
+
+Champ email
+
+Bouton Subscribe / Donate
+
+🔹 FOOTER COMPLET
+
+Logo + slogan
+
+Liens rapides :
+
+About
+
+Events
+
+Issues
+
+Blog
+
+Contact
+
+Coordonnées :
+
+Email
+
+Téléphone
+
+Adresse
+
+Réseaux sociaux
+
+Copyright
+
+🎨 3. Direction artistique (très important)
+
+Style : politique, crédible, moderne
+
+Palette :
+
+Bleu foncé / Bleu roi
+
+Blanc
+
+Rouge ou orange accent
+
+Typographie :
+
+Titres : bold, uppercase partiel
+
+Textes : lisibles, professionnels
+
+Espaces généreux
+
+Responsive mobile / tablette / desktop
+
+⚙️ 4. Contraintes techniques
+
+Chaque section dans un composant séparé
+
+Utiliser container, grid, flex
+
+Aucune librairie inutile
+
+Code commenté
+
+Prévoir données mock (JSON)
+
+✅ Résultat attendu
+
+Une page visuellement quasi identique à Politicx – Home One
+
+Prête à être personnalisée (textes, images, couleurs)
+
+Qualité production-ready
+
+Respect total de la hiérarchie visuelle
