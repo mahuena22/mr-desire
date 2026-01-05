@@ -9,10 +9,10 @@ const TopBar = () => {
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
         <div className="flex items-center gap-2">
           <Mail size={14} />
-          <span>Email Us — We have raised $50M so far, Donate for the campaign today!</span>
+          <span>Contactez-nous — Nous avons déjà récolté 50M$, faites un don pour la campagne aujourd'hui !</span>
         </div>
         <Link href="#donate" className="underline hover:text-blue-100 flex items-center gap-1">
-          Donate Now <ArrowRight size={14} />
+          Faire un don maintenant <ArrowRight size={14} />
         </Link>
       </div>
     </div>

@@ -21,10 +21,10 @@ const Navbar = () => {
   }, []);
 
   const navLinks = [
-    { name: "Home", href: "/", dropdown: ["Home One", "Home Two", "Home Three"] },
-    { name: "About", href: "#about", dropdown: ["About 1", "About 2", "About 3"] },
-    { name: "Pages", href: "#pages", dropdown: ["FAQ", "Community", "Team", "Events", "Issues", "Donation"] },
-    { name: "Blogs", href: "#blog", dropdown: ["Blog 1", "Blog 2", "Blog 3"] },
+    { name: "Accueil", href: "/", dropdown: ["Accueil Un", "Accueil Deux", "Accueil Trois"] },
+    { name: "À Propos", href: "#about", dropdown: ["À Propos 1", "À Propos 2", "À Propos 3"] },
+    { name: "Pages", href: "#pages", dropdown: ["FAQ", "Communauté", "Équipe", "Événements", "Problèmes", "Donation"] },
+    { name: "Actualités", href: "#blog", dropdown: ["Blog 1", "Blog 2", "Blog 3"] },
     { name: "Contact", href: "#contact", dropdown: ["Contact 1", "Contact 2", "Contact 3"] },
   ];
 
@@ -54,7 +54,7 @@ const Navbar = () => {
               </Link>
             ))}
             <button className="bg-primary-blue text-white px-6 py-2.5 rounded-full font-semibold hover:bg-blue-700 transition-all shadow-lg hover:shadow-blue-200">
-              Donate Now
+              Donner Maintenant
             </button>
           </div>
 

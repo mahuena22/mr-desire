@@ -52,7 +52,7 @@ const TopBar = ()=>{
                             columnNumber: 11
                         }, ("TURBOPACK compile-time value", void 0)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                            children: "Email Us — We have raised $50M so far, Donate for the campaign today!"
+                            children: "Contactez-nous — Nous avons déjà récolté 50M$, faites un don pour la campagne aujourd'hui !"
                         }, void 0, false, {
                             fileName: "[project]/src/components/TopBar.tsx",
                             lineNumber: 12,
@@ -68,13 +68,13 @@ const TopBar = ()=>{
                     href: "#donate",
                     className: "underline hover:text-blue-100 flex items-center gap-1",
                     children: [
-                        "Donate Now ",
+                        "Faire un don maintenant ",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$right$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowRight$3e$__["ArrowRight"], {
                             size: 14
                         }, void 0, false, {
                             fileName: "[project]/src/components/TopBar.tsx",
                             lineNumber: 15,
-                            columnNumber: 22
+                            columnNumber: 35
                         }, ("TURBOPACK compile-time value", void 0))
                     ]
                 }, void 0, true, {
@@ -131,21 +131,21 @@ const Navbar = ()=>{
     }, []);
     const navLinks = [
         {
-            name: "Home",
+            name: "Accueil",
             href: "/",
             dropdown: [
-                "Home One",
-                "Home Two",
-                "Home Three"
+                "Accueil Un",
+                "Accueil Deux",
+                "Accueil Trois"
             ]
         },
         {
-            name: "About",
+            name: "À Propos",
             href: "#about",
             dropdown: [
-                "About 1",
-                "About 2",
-                "About 3"
+                "À Propos 1",
+                "À Propos 2",
+                "À Propos 3"
             ]
         },
         {
@@ -153,15 +153,15 @@ const Navbar = ()=>{
             href: "#pages",
             dropdown: [
                 "FAQ",
-                "Community",
-                "Team",
-                "Events",
-                "Issues",
+                "Communauté",
+                "Équipe",
+                "Événements",
+                "Problèmes",
                 "Donation"
             ]
         },
         {
-            name: "Blogs",
+            name: "Actualités",
             href: "#blog",
             dropdown: [
                 "Blog 1",
@@ -226,7 +226,7 @@ const Navbar = ()=>{
                                         }, ("TURBOPACK compile-time value", void 0))),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                         className: "bg-primary-blue text-white px-6 py-2.5 rounded-full font-semibold hover:bg-blue-700 transition-all shadow-lg hover:shadow-blue-200",
-                                        children: "Donate Now"
+                                        children: "Donner Maintenant"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/Navbar.tsx",
                                         lineNumber: 56,
@@ -352,7 +352,7 @@ const Hero = ()=>{
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                             className: "inline-block px-4 py-1.5 bg-blue-100 text-primary-blue text-sm font-bold rounded-full mb-6",
-                            children: "Vote & Support"
+                            children: "Votez & Soutenez"
                         }, void 0, false, {
                             fileName: "[project]/src/components/sections/Hero.tsx",
                             lineNumber: 16,
@@ -361,15 +361,16 @@ const Hero = ()=>{
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
                             className: "text-5xl md:text-7xl font-black text-primary-dark leading-tight mb-8",
                             children: [
-                                "We’re Ideal For All The ",
+                                "Nous sommes l'idéal pour un ",
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     className: "text-primary-blue",
-                                    children: "People’s Brighter Future"
+                                    children: "avenir plus radieux"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/sections/Hero.tsx",
                                     lineNumber: 20,
-                                    columnNumber: 37
-                                }, ("TURBOPACK compile-time value", void 0))
+                                    columnNumber: 41
+                                }, ("TURBOPACK compile-time value", void 0)),
+                                " pour tous"
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/sections/Hero.tsx",
@@ -378,7 +379,7 @@ const Hero = ()=>{
                         }, ("TURBOPACK compile-time value", void 0)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                             className: "text-xl text-zinc-600 mb-10 max-w-lg leading-relaxed",
-                            children: "Join our movement to build a stronger community, focused on real change and sustainable progress for everyone."
+                            children: "Rejoignez notre mouvement pour construire une communauté plus forte, axée sur un changement réel et un progrès durable pour tous."
                         }, void 0, false, {
                             fileName: "[project]/src/components/sections/Hero.tsx",
                             lineNumber: 22,
@@ -389,7 +390,7 @@ const Hero = ()=>{
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                     className: "bg-primary-blue text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-blue-700 transition-all shadow-xl shadow-blue-200",
-                                    children: "JOIN THE CAMPAIGN"
+                                    children: "REJOINDRE LA CAMPAGNE"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/sections/Hero.tsx",
                                     lineNumber: 26,
@@ -397,7 +398,7 @@ const Hero = ()=>{
                                 }, ("TURBOPACK compile-time value", void 0)),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                     className: "bg-white text-primary-dark border-2 border-zinc-200 px-10 py-4 rounded-xl font-bold text-lg hover:bg-zinc-50 transition-all",
-                                    children: "LEARN MORE"
+                                    children: "EN SAVOIR PLUS"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/sections/Hero.tsx",
                                     lineNumber: 29,
@@ -509,7 +510,7 @@ const DonationBar = ()=>{
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                             className: "text-primary-blue font-black text-6xl md:text-8xl block mb-4",
-                            children: "$50,000,000"
+                            children: "50 000 000 $"
                         }, void 0, false, {
                             fileName: "[project]/src/components/sections/DonationBar.tsx",
                             lineNumber: 10,
@@ -517,7 +518,7 @@ const DonationBar = ()=>{
                         }, ("TURBOPACK compile-time value", void 0)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                             className: "text-white/60 text-xl font-medium uppercase tracking-widest",
-                            children: "Total Donations Collected So Far"
+                            children: "Total des dons collectés jusqu'à présent"
                         }, void 0, false, {
                             fileName: "[project]/src/components/sections/DonationBar.tsx",
                             lineNumber: 11,
@@ -540,7 +541,7 @@ const DonationBar = ()=>{
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                             className: "text-white font-bold text-lg italic",
-                                            children: "Campaign Progress"
+                                            children: "Progression de la campagne"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/sections/DonationBar.tsx",
                                             lineNumber: 16,
@@ -595,7 +596,7 @@ const DonationBar = ()=>{
                         }, ("TURBOPACK compile-time value", void 0)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                             className: "bg-primary-red text-white px-12 py-5 rounded-2xl font-black text-xl hover:bg-red-700 transition-all hover:scale-105 shadow-2xl shadow-red-900/40 shrink-0",
-                            children: "DONATE NOW"
+                            children: "FAIRE UN DON MAINTENANT"
                         }, void 0, false, {
                             fileName: "[project]/src/components/sections/DonationBar.tsx",
                             lineNumber: 29,
@@ -667,8 +668,8 @@ const stats = [
             lineNumber: 11,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
-        label: "Donations Collected",
-        value: "$50M+"
+        label: "Dons Collectés",
+        value: "50M$+"
     },
     {
         icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$users$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Users$3e$__["Users"], {
@@ -678,7 +679,7 @@ const stats = [
             lineNumber: 12,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
-        label: "Volunteers",
+        label: "Bénévoles",
         value: "250K+"
     },
     {
@@ -700,7 +701,7 @@ const stats = [
             lineNumber: 14,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
-        label: "Projects Done",
+        label: "Projets Réalisés",
         value: "850+"
     }
 ];
@@ -713,8 +714,8 @@ const priorities = [
             lineNumber: 18,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
-        title: "Candidate Platforms & Policies",
-        desc: "Our comprehensive roadmap for national progress and local development."
+        title: "Plateformes & Politiques",
+        desc: "Notre feuille de route complète pour le progrès national et le développement local."
     },
     {
         icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$users$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Users$3e$__["Users"], {
@@ -724,8 +725,8 @@ const priorities = [
             lineNumber: 19,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
-        title: "Partnerships & Collaborations",
-        desc: "Working together with community leaders and stakeholders for unified growth."
+        title: "Partenariats & Collaborations",
+        desc: "Travailler ensemble avec les leaders communautaires pour une croissance unifiée."
     },
     {
         icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$shield$2d$check$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__ShieldCheck$3e$__["ShieldCheck"], {
@@ -735,8 +736,8 @@ const priorities = [
             lineNumber: 20,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
-        title: "Social Justice",
-        desc: "Ensuring equality, fairness, and justice for every member of our society."
+        title: "Justice Sociale",
+        desc: "Assurer l'égalité, l'équité et la justice pour chaque membre de notre société."
     },
     {
         icon: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$heart$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Heart$3e$__["Heart"], {
@@ -746,28 +747,28 @@ const priorities = [
             lineNumber: 21,
             columnNumber: 11
         }, ("TURBOPACK compile-time value", void 0)),
-        title: "Fight for Rights",
-        desc: "Protecting individual liberties and advocating for the vulnerable."
+        title: "Lutte pour les Droits",
+        desc: "Protéger les libertés individuelles et plaider pour les plus vulnérables."
     }
 ];
 const blogPosts = [
     {
-        date: "Oct 24, 2025",
-        title: "New Economic Plan Revealed",
-        image: "Economic Update",
-        excerpt: "Details on how we plan to revitalize the local industrial sector..."
+        date: "24 Oct 2025",
+        title: "Nouveau Plan Économique Révélé",
+        image: "Mise à jour Éco",
+        excerpt: "Détails sur la façon dont nous prévoyons de revitaliser le secteur industriel local..."
     },
     {
-        date: "Oct 20, 2025",
-        title: "Education First Initiative",
-        image: "School Visit",
-        excerpt: "A visit to the community college to discuss vocational training..."
+        date: "20 Oct 2025",
+        title: "Initiative L'Éducation d'Abord",
+        image: "Visite d'École",
+        excerpt: "Une visite au collège communautaire pour discuter de la formation professionnelle..."
     },
     {
-        date: "Oct 15, 2025",
-        title: "Healthcare For All Rally",
-        image: "Rally Photo",
-        excerpt: "Thousands gathered to support the new healthcare policy proposal..."
+        date: "15 Oct 2025",
+        title: "Rassemblement Santé pour Tous",
+        image: "Photo de Manifestation",
+        excerpt: "Des milliers de personnes se sont rassemblées pour soutenir la nouvelle politique de santé..."
     }
 ];
 function Home() {
@@ -858,7 +859,7 @@ function Home() {
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     className: "text-primary-blue font-bold uppercase tracking-widest text-sm",
-                                    children: "What we stand for"
+                                    children: "Ce que nous défendons"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/page.tsx",
                                     lineNumber: 60,
@@ -866,7 +867,7 @@ function Home() {
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                                     className: "text-4xl md:text-5xl font-black text-primary-dark mt-4",
-                                    children: "Our Main Priorities"
+                                    children: "Nos Principales Priorités"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/page.tsx",
                                     lineNumber: 61,
@@ -957,7 +958,7 @@ function Home() {
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     className: "text-primary-red font-bold uppercase tracking-widest text-sm",
-                                    children: "A Message from the candidate"
+                                    children: "Un message du candidat"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/page.tsx",
                                     lineNumber: 88,
@@ -965,7 +966,7 @@ function Home() {
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                                     className: "text-4xl md:text-5xl font-black text-primary-dark mt-4 mb-8",
-                                    children: "Together, We Can Change the Direction of Our Nation."
+                                    children: "Ensemble, nous pouvons changer la direction de notre nation."
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/page.tsx",
                                     lineNumber: 89,
@@ -975,14 +976,14 @@ function Home() {
                                     className: "space-y-6 text-lg text-zinc-600 leading-relaxed",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                            children: '"My fellow citizens, we stand at a critical crossroads. The decisions we make today will echo for generations. I am running for office not for personal gain, but because I believe in the untapped potential of our communities."'
+                                            children: '"Mes chers concitoyens, nous nous trouvons à un carrefour critique. Les décisions que nous prenons aujourd\'hui résonneront pendant des générations. Je me présente non pas pour un gain personnel, mais parce que je crois au potentiel inexploité de nos communautés."'
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/page.tsx",
                                             lineNumber: 91,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                            children: '"Our platform is built on listening to you—the parents, the workers, the students, and the seniors who make this country great. We have a plan that brings real, measurable results."'
+                                            children: '"Notre plateforme est construite en vous écoutant — les parents, les travailleurs, les étudiants et les seniors qui font la grandeur de ce pays. Nous avons un plan qui apporte des résultats réels et mesurables."'
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/page.tsx",
                                             lineNumber: 94,
@@ -999,7 +1000,7 @@ function Home() {
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
                                             className: "text-2xl font-black text-primary-dark italic",
-                                            children: "CANDIDATE NAME"
+                                            children: "NOM DU CANDIDAT"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/page.tsx",
                                             lineNumber: 99,
@@ -1007,7 +1008,7 @@ function Home() {
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             className: "text-primary-blue font-bold mt-1",
-                                            children: "Movement for Change"
+                                            children: "Mouvement pour le Changement"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/page.tsx",
                                             lineNumber: 100,
@@ -1051,7 +1052,7 @@ function Home() {
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                                 className: "text-4xl md:text-6xl font-black text-white mb-8",
-                                children: "Join us to build a better future"
+                                children: "Rejoignez-nous pour construire un avenir meilleur"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/page.tsx",
                                 lineNumber: 110,
@@ -1059,7 +1060,7 @@ function Home() {
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                 className: "text-xl text-blue-100 mb-12",
-                                children: "Every hand counts. Every voice matters. Be part of the movement that is reshaping our tomorrow."
+                                children: "Chaque main compte. Chaque voix importe. Faites partie du mouvement qui façonne notre avenir."
                             }, void 0, false, {
                                 fileName: "[project]/src/app/page.tsx",
                                 lineNumber: 111,
@@ -1067,7 +1068,7 @@ function Home() {
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                 className: "bg-white text-primary-blue px-12 py-5 rounded-2xl font-black text-xl hover:bg-zinc-100 transition-all shadow-2xl shadow-blue-900/40",
-                                children: "BECOME A VOLUNTEER"
+                                children: "DEVENIR BÉNÉVOLE"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/page.tsx",
                                 lineNumber: 112,
@@ -1098,7 +1099,7 @@ function Home() {
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                             className: "text-primary-blue font-bold uppercase tracking-widest text-sm",
-                                            children: "Updates"
+                                            children: "Mises à jour"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/page.tsx",
                                             lineNumber: 123,
@@ -1106,7 +1107,7 @@ function Home() {
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                                             className: "text-4xl md:text-5xl font-black text-primary-dark mt-4",
-                                            children: "Browse Our Latest News & Articles On Politico"
+                                            children: "Parcourez nos dernières actualités & articles sur Politico"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/page.tsx",
                                             lineNumber: 124,
@@ -1121,13 +1122,13 @@ function Home() {
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                     className: "flex items-center gap-2 text-primary-blue font-bold hover:underline",
                                     children: [
-                                        "View All News ",
+                                        "Voir toutes les actualités ",
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$right$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowRight$3e$__["ArrowRight"], {
                                             size: 20
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/page.tsx",
                                             lineNumber: 127,
-                                            columnNumber: 29
+                                            columnNumber: 42
                                         }, this)
                                     ]
                                 }, void 0, true, {
@@ -1198,13 +1199,13 @@ function Home() {
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                             className: "font-bold text-primary-blue inline-flex items-center gap-1",
                                             children: [
-                                                "Read More ",
+                                                "Lire la suite ",
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$right$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowRight$3e$__["ArrowRight"], {
                                                     size: 18
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/page.tsx",
                                                     lineNumber: 146,
-                                                    columnNumber: 29
+                                                    columnNumber: 33
                                                 }, this)
                                             ]
                                         }, void 0, true, {
@@ -1243,7 +1244,7 @@ function Home() {
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                                     className: "text-3xl md:text-5xl font-black mb-4",
-                                    children: "Confirm Where You’ll Vote!"
+                                    children: "Confirmez votre lieu de vote !"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/page.tsx",
                                     lineNumber: 158,
@@ -1251,7 +1252,7 @@ function Home() {
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                     className: "text-xl text-red-100",
-                                    children: "Make sure your voice is heard in the upcoming election."
+                                    children: "Assurez-vous que votre voix soit entendue lors des prochaines élections."
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/page.tsx",
                                     lineNumber: 159,
@@ -1265,7 +1266,7 @@ function Home() {
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                             className: "bg-white text-primary-red px-12 py-4 rounded-xl font-black text-lg hover:bg-zinc-100 transition-all shadow-xl",
-                            children: "CHECK STATUS"
+                            children: "VÉRIFIER LE STATUT"
                         }, void 0, false, {
                             fileName: "[project]/src/app/page.tsx",
                             lineNumber: 161,
@@ -1289,7 +1290,7 @@ function Home() {
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                             className: "text-3xl md:text-4xl font-black text-primary-dark mb-8",
-                            children: "Subscribe to Our Newsletter"
+                            children: "Abonnez-vous à notre newsletter"
                         }, void 0, false, {
                             fileName: "[project]/src/app/page.tsx",
                             lineNumber: 170,
@@ -1300,7 +1301,7 @@ function Home() {
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
                                     type: "email",
-                                    placeholder: "Your Email Address",
+                                    placeholder: "Votre adresse e-mail",
                                     className: "flex-1 px-6 py-4 rounded-xl border border-zinc-200 focus:outline-none focus:ring-2 focus:ring-primary-blue bg-white"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/page.tsx",
@@ -1309,7 +1310,7 @@ function Home() {
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                     className: "bg-primary-blue text-white px-10 py-4 rounded-xl font-bold hover:bg-blue-700 transition-all",
-                                    children: "SUBSCRIBE"
+                                    children: "S'ABONNER"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/page.tsx",
                                     lineNumber: 177,
@@ -1348,14 +1349,14 @@ function Home() {
                                             href: "/",
                                             className: "text-3xl font-black mb-6 block",
                                             children: [
-                                                "CANDIDATE",
+                                                "CANDIDAT",
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                     className: "text-primary-blue",
                                                     children: "2026"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/page.tsx",
                                                     lineNumber: 190,
-                                                    columnNumber: 26
+                                                    columnNumber: 25
                                                 }, this)
                                             ]
                                         }, void 0, true, {
@@ -1365,7 +1366,7 @@ function Home() {
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             className: "text-zinc-400 text-lg max-w-md mb-8",
-                                            children: "Building a nation where every voice is heard and every citizen has the opportunity to thrive. Join our movement today."
+                                            children: "Construire une nation où chaque voix est entendue et chaque citoyen a l'opportunité de s'épanouir. Rejoignez notre mouvement aujourd'hui."
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/page.tsx",
                                             lineNumber: 192,
@@ -1408,7 +1409,7 @@ function Home() {
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
                                             className: "text-xl font-bold mb-8",
-                                            children: "Quick Links"
+                                            children: "Liens Rapides"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/page.tsx",
                                             lineNumber: 204,
@@ -1421,7 +1422,7 @@ function Home() {
                                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                                         href: "#about",
                                                         className: "hover:text-white transition-colors",
-                                                        children: "About Us"
+                                                        children: "À Propos"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/page.tsx",
                                                         lineNumber: 206,
@@ -1436,7 +1437,7 @@ function Home() {
                                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                                         href: "#events",
                                                         className: "hover:text-white transition-colors",
-                                                        children: "Events"
+                                                        children: "Événements"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/page.tsx",
                                                         lineNumber: 207,
@@ -1451,7 +1452,7 @@ function Home() {
                                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                                         href: "#issues",
                                                         className: "hover:text-white transition-colors",
-                                                        children: "Key Issues"
+                                                        children: "Priorités"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/page.tsx",
                                                         lineNumber: 208,
@@ -1466,7 +1467,7 @@ function Home() {
                                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                                         href: "#blog",
                                                         className: "hover:text-white transition-colors",
-                                                        children: "Latest News"
+                                                        children: "Dernières Nouvelles"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/page.tsx",
                                                         lineNumber: 209,
@@ -1508,7 +1509,7 @@ function Home() {
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
                                             className: "text-xl font-bold mb-8",
-                                            children: "Contact Us"
+                                            children: "Nous Contacter"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/page.tsx",
                                             lineNumber: 214,
@@ -1608,7 +1609,7 @@ function Home() {
                             className: "pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 text-zinc-500 font-medium",
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                    children: "© 2026 Candidate Campaign. All Rights Reserved."
+                                    children: "© 2026 Campagne du Candidat. Tous droits réservés."
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/page.tsx",
                                     lineNumber: 232,
@@ -1620,7 +1621,7 @@ function Home() {
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                             href: "#",
                                             className: "hover:text-white",
-                                            children: "Privacy Policy"
+                                            children: "Politique de Confidentialité"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/page.tsx",
                                             lineNumber: 234,
@@ -1629,7 +1630,7 @@ function Home() {
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                             href: "#",
                                             className: "hover:text-white",
-                                            children: "Terms of Service"
+                                            children: "Conditions d'Utilisation"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/page.tsx",
                                             lineNumber: 235,

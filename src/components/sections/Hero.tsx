@@ -14,20 +14,20 @@ const Hero = () => {
           className="z-10"
         >
           <span className="inline-block px-4 py-1.5 bg-blue-100 text-primary-blue text-sm font-bold rounded-full mb-6">
-            Vote & Support
+            Votez & Soutenez
           </span>
           <h1 className="text-5xl md:text-7xl font-black text-primary-dark leading-tight mb-8">
-            We’re Ideal For All The <span className="text-primary-blue">People’s Brighter Future</span>
+            Nous sommes l'idéal pour un <span className="text-primary-blue">avenir plus radieux</span> pour tous
           </h1>
           <p className="text-xl text-zinc-600 mb-10 max-w-lg leading-relaxed">
-            Join our movement to build a stronger community, focused on real change and sustainable progress for everyone.
+            Rejoignez notre mouvement pour construire une communauté plus forte, axée sur un changement réel et un progrès durable pour tous.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <button className="bg-primary-blue text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-blue-700 transition-all shadow-xl shadow-blue-200">
-              JOIN THE CAMPAIGN
+              REJOINDRE LA CAMPAGNE
             </button>
             <button className="bg-white text-primary-dark border-2 border-zinc-200 px-10 py-4 rounded-xl font-bold text-lg hover:bg-zinc-50 transition-all">
-              LEARN MORE
+              EN SAVOIR PLUS
             </button>
           </div>
         </motion.div>
