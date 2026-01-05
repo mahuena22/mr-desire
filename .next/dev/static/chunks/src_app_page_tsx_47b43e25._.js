@@ -1,8 +1,8 @@
 (globalThis.TURBOPACK_CHUNK_LISTS || (globalThis.TURBOPACK_CHUNK_LISTS = [])).push({
     script: typeof document === "object" ? document.currentScript : undefined,
     chunks: [
-  "static/chunks/node_modules_3a831a3a._.js",
-  "static/chunks/src_e0851466._.js"
+  "static/chunks/src_c1709af8._.js",
+  "static/chunks/node_modules_7f0f0520._.js"
 ],
     source: "dynamic"
 });

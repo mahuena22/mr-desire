@@ -8,9 +8,9 @@ import { motion } from "framer-motion";
 import { DollarSign, Users, Flag, CheckCircle, GraduationCap, Heart, Briefcase, ShieldCheck, Calendar, ArrowRight, Mail, Phone, MapPin, Facebook, Twitter, Instagram, Linkedin } from "lucide-react";
 
 const stats = [
-  { icon: <DollarSign className="w-8 h-8 text-primary-blue" />, label: "Total Donations", value: "$50M+" },
+  { icon: <DollarSign className="w-8 h-8 text-primary-blue" />, label: "Donations Collected", value: "$50M+" },
   { icon: <Users className="w-8 h-8 text-primary-blue" />, label: "Volunteers", value: "250K+" },
-  { icon: <Flag className="w-8 h-8 text-primary-blue" />, label: "Campaigns", value: "1.2K+" },
+  { icon: <Flag className="w-8 h-8 text-primary-blue" />, label: "Missions", value: "1.2K+" },
   { icon: <CheckCircle className="w-8 h-8 text-primary-blue" />, label: "Projects Done", value: "850+" },
 ];
 
@@ -121,7 +121,7 @@ export default function Home() {
           <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
             <div>
               <span className="text-primary-blue font-bold uppercase tracking-widest text-sm">Updates</span>
-              <h2 className="text-4xl md:text-5xl font-black text-primary-dark mt-4">Latest News & Updates</h2>
+              <h2 className="text-4xl md:text-5xl font-black text-primary-dark mt-4">Browse Our Latest News & Articles On Politico</h2>
             </div>
             <button className="flex items-center gap-2 text-primary-blue font-bold hover:underline">
               View All News <ArrowRight size={20} />
