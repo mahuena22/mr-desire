@@ -33,31 +33,7 @@ export default function Home() {
     <main className="min-h-screen bg-white">
       <Navbar />
       <Hero />
-      <DonationBar />
-
-      {/* Stats Section */}
-      <section className="py-20 bg-zinc-50 border-y border-zinc-100">
-        <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-          {stats.map((stat, i) => (
-            <motion.div
-              key={i}
-              initial={{ opacity: 0, scale: 0.9 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true }}
-              transition={{ delay: i * 0.1 }}
-              className="bg-white p-10 rounded-3xl shadow-xl shadow-zinc-200/50 border border-zinc-100 text-center flex flex-col items-center"
-            >
-              <div className="mb-6 bg-zinc-50 p-4 rounded-2xl">{stat.icon}</div>
-              <h3 className="text-4xl font-black text-primary-dark mb-2">
-                <AnimatedCounter value={stat.value} />
-                {stat.suffix}
-              </h3>
-              <p className="text-zinc-500 font-bold uppercase tracking-wider text-sm">{stat.label}</p>
-            </motion.div>
-          ))}
-        </div>
-      </section>
-
+      
       {/* Priorities Section */}
       <section id="issues" className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-6 md:px-12">
