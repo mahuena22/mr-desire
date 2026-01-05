@@ -35,7 +35,7 @@ const Hero = () => {
             Découvrez les offres d'emploi, les services, les événements et bien plus encore.
           </p>
 
-          <div className="flex justify-center">
+          <div className="flex justify-center mb-16">
             <motion.button 
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
@@ -49,26 +49,24 @@ const Hero = () => {
               </span>
             </motion.button>
           </div>
-        </motion.div>
-      </div>
 
-      {/* Stats Bar at the bottom of Hero */}
-      <div className="absolute bottom-0 left-0 w-full z-20">
-        <div className="max-w-7xl mx-auto px-6 pb-6 md:pb-12">
-           <div className="grid grid-cols-2 md:grid-cols-4 bg-[#1a1f2e]/95 backdrop-blur-md border border-white/10 rounded-sm overflow-hidden shadow-2xl">
-              <StatItem value={500} label="DONS" prefix="$" suffix="k" />
-              <StatItem value={730} label="BÉNÉVOLES" suffix="+" />
-              <StatItem value={325} label="MISSIONS" />
-              <div className="bg-primary-red flex items-center justify-center py-6 md:py-10 cursor-pointer hover:bg-red-700 transition-colors col-span-2 md:col-span-1">
-                 <motion.div
-                   animate={{ y: [0, 8, 0] }}
-                   transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-                 >
-                   <ArrowRight size={32} className="rotate-90 text-white" strokeWidth={3} />
-                 </motion.div>
-              </div>
-           </div>
-        </div>
+          {/* Stats Bar Integrated in Hero Content */}
+          <div className="max-w-5xl mx-auto px-4">
+             <div className="grid grid-cols-2 md:grid-cols-4 bg-[#1a1f2e]/95 backdrop-blur-md border border-white/10 rounded-sm overflow-hidden shadow-2xl">
+                <StatItem value={500} label="DONS" prefix="$" suffix="k" />
+                <StatItem value={730} label="BÉNÉVOLES" suffix="+" />
+                <StatItem value={325} label="MISSIONS" />
+                <div className="bg-primary-red flex items-center justify-center py-6 md:py-10 cursor-pointer hover:bg-red-700 transition-colors col-span-2 md:col-span-1">
+                   <motion.div
+                     animate={{ y: [0, 8, 0] }}
+                     transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
+                   >
+                     <ArrowRight size={32} className="rotate-90 text-white" strokeWidth={3} />
+                   </motion.div>
+                </div>
+             </div>
+          </div>
+        </motion.div>
       </div>
     </section>
   );
