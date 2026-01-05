@@ -6,6 +6,8 @@ import { motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 
+import TopBar from "./TopBar";
+
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -19,22 +21,22 @@ const Navbar = () => {
   }, []);
 
   const navLinks = [
-    { name: "Home", href: "/" },
-    { name: "About", href: "#about" },
-    { name: "Issues", href: "#issues" },
-    { name: "Events", href: "#events" },
-    { name: "Community", href: "#community" },
-    { name: "Blog", href: "#blog" },
-    { name: "Contact", href: "#contact" },
+    { name: "Home", href: "/", dropdown: ["Home One", "Home Two", "Home Three"] },
+    { name: "About", href: "#about", dropdown: ["About 1", "About 2", "About 3"] },
+    { name: "Pages", href: "#pages", dropdown: ["FAQ", "Community", "Team", "Events", "Issues", "Donation"] },
+    { name: "Blogs", href: "#blog", dropdown: ["Blog 1", "Blog 2", "Blog 3"] },
+    { name: "Contact", href: "#contact", dropdown: ["Contact 1", "Contact 2", "Contact 3"] },
   ];
 
   return (
-    <nav
-      className={cn(
-        "fixed top-0 w-full z-50 transition-all duration-300",
-        scrolled ? "bg-white shadow-md py-4" : "bg-transparent py-6"
-      )}
-    >
+    <div className="fixed top-0 w-full z-50">
+      <TopBar />
+      <nav
+        className={cn(
+          "w-full transition-all duration-300 border-b border-white/10",
+          scrolled ? "bg-white shadow-md py-4 text-primary-dark" : "bg-white/95 backdrop-blur-md py-6 text-primary-dark"
+        )}
+      >
       <div className="max-w-7xl mx-auto px-6 md:px-12 flex justify-between items-center">
         <Link href="/" className="text-2xl font-bold text-primary-dark">
           CANDIDATE<span className="text-primary-blue">2026</span>

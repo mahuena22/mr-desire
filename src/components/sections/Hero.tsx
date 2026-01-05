@@ -17,10 +17,10 @@ const Hero = () => {
             Vote & Support
           </span>
           <h1 className="text-5xl md:text-7xl font-black text-primary-dark leading-tight mb-8">
-            Building a <span className="text-primary-blue">Better Future</span> for All.
+            We’re Ideal For All The <span className="text-primary-blue">People’s Brighter Future</span>
           </h1>
           <p className="text-xl text-zinc-600 mb-10 max-w-lg leading-relaxed">
-            Our campaign is focused on creating real change through economic empowerment, quality education, and accessible healthcare for every citizen.
+            Join our movement to build a stronger community, focused on real change and sustainable progress for everyone.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <button className="bg-primary-blue text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-blue-700 transition-all shadow-xl shadow-blue-200">

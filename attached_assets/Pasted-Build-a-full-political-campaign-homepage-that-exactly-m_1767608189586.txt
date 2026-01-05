@@ -1,0 +1,125 @@
+Build a full political campaign homepage that exactly matches the design and layout of the “Politicx Home Two” Webflow template. Use React (Next.js with App Router), Tailwind CSS, responsive layouts, and animated counters. Follow this structure and include all sections listed below.
+
+👉 Prompt à copier/coller
+
+Project Setup
+
+Use: Next.js + Tailwind CSS + Framer Motion
+
+Create reusable components for sections
+
+Use placeholder images and dynamic data mocks
+
+Sections to implement (in order):
+
+1. Top Bar
+
+Small notification: “Email Us — We have raised $50M so far, Donate for the campaign today!”
+
+Link to Donate
+
+2. Header / Navigation
+
+Logo
+
+Menu: Home One, Home Two, Home Three
+
+About (1,2,3), Pages (FAQ, Community, Team, Events, Issues, Donation), Blogs (1,2,3), Contact (1,2,3)
+
+Optional Cart icon placeholder
+
+Responsive mobile hamburger
+
+3. Hero Section
+
+Headline: “We’re Ideal For All The People’s Brighter Future”
+
+Subtext under the headline
+
+Large campaign image on the right
+
+Primary CTA: JOIN THE CAMPAIGN
+
+4. Stats & Donation Blocks
+
+Animated number counters for:
+
+Donations collected
+
+Volunteers
+
+Missions
+
+Projects done
+
+Clean card layout
+
+Emphasis on strong visibility
+
+5. Candidate Message Section
+
+Image of candidate
+
+Rich text block with candid message quote and signature graphic
+
+Secondary CTA
+
+6. Features / Highlights Grid or Carousel
+
+Blocks describing:
+
+Candidate Platforms & Policies
+
+Partnerships & Collaborations
+
+Social Justice
+
+Fight for Rights
+
+Use icons and descriptive titles
+
+7. News / Articles Section
+
+Title: “Browse Our Latest News & Articles On Politico”
+
+3 article cards with:
+
+Date, title, short preview, and link
+
+8. Donation Highlight
+
+Section with large donation amount display
+
+CTA: Donate Now
+
+9. Confirm Voting CTA
+
+Section titled: “Confirm Where You’ll Vote!”
+
+Secondary CTA button
+
+10. Newsletter Signup
+
+Email input + Subscribe button
+
+11. Footer
+
+Contact info: address, email, phone
+
+Quick links: Home, About, Events, Community, Blog, Contact
+
+Legal & utility links
+
+Design Notes & Requirements
+
+Typography & color scheme: professional political (blues/darks/reds)
+
+Responsive for all devices
+
+Smooth animations on load & hover
+
+Clean, production-ready code
+
+Comment reusable components
+
+Use Tailwind utilities for layout, spacing, and color

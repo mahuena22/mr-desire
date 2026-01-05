@@ -15,10 +15,10 @@ const stats = [
 ];
 
 const priorities = [
-  { icon: <Briefcase className="w-10 h-10" />, title: "Economic Empowerment", desc: "Creating sustainable jobs and supporting local businesses for a thriving economy." },
-  { icon: <GraduationCap className="w-10 h-10" />, title: "Quality Education", desc: "Investing in our future by modernizing schools and supporting teachers." },
-  { icon: <Heart className="w-10 h-10" />, title: "Healthcare Support", desc: "Ensuring affordable and accessible medical care for every family in our nation." },
-  { icon: <ShieldCheck className="w-10 h-10" />, title: "Social Services", desc: "Strengthening community bonds and providing safety nets for those in need." },
+  { icon: <Briefcase className="w-10 h-10" />, title: "Candidate Platforms & Policies", desc: "Our comprehensive roadmap for national progress and local development." },
+  { icon: <Users className="w-10 h-10" />, title: "Partnerships & Collaborations", desc: "Working together with community leaders and stakeholders for unified growth." },
+  { icon: <ShieldCheck className="w-10 h-10" />, title: "Social Justice", desc: "Ensuring equality, fairness, and justice for every member of our society." },
+  { icon: <Heart className="w-10 h-10" />, title: "Fight for Rights", desc: "Protecting individual liberties and advocating for the vulnerable." },
 ];
 
 const blogPosts = [
@@ -148,6 +148,36 @@ export default function Home() {
               </article>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Confirm Voting Section */}
+      <section className="py-20 bg-primary-red text-white">
+        <div className="max-w-7xl mx-auto px-6 md:px-12 flex flex-col md:flex-row items-center justify-between gap-8">
+          <div>
+            <h2 className="text-3xl md:text-5xl font-black mb-4">Confirm Where You’ll Vote!</h2>
+            <p className="text-xl text-red-100">Make sure your voice is heard in the upcoming election.</p>
+          </div>
+          <button className="bg-white text-primary-red px-12 py-4 rounded-xl font-black text-lg hover:bg-zinc-100 transition-all shadow-xl">
+            CHECK STATUS
+          </button>
+        </div>
+      </section>
+
+      {/* Newsletter Section */}
+      <section className="py-24 bg-zinc-50 border-t border-zinc-100">
+        <div className="max-w-4xl mx-auto px-6 text-center">
+          <h2 className="text-3xl md:text-4xl font-black text-primary-dark mb-8">Subscribe to Our Newsletter</h2>
+          <form className="flex flex-col sm:flex-row gap-4">
+            <input 
+              type="email" 
+              placeholder="Your Email Address" 
+              className="flex-1 px-6 py-4 rounded-xl border border-zinc-200 focus:outline-none focus:ring-2 focus:ring-primary-blue bg-white"
+            />
+            <button className="bg-primary-blue text-white px-10 py-4 rounded-xl font-bold hover:bg-blue-700 transition-all">
+              SUBSCRIBE
+            </button>
+          </form>
         </div>
       </section>
 
