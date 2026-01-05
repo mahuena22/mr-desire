@@ -3,7 +3,8 @@
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/sections/Hero";
-import DonationBar from "@/components/sections/DonationBar";
+import CandidateMessage from "@/components/sections/CandidateMessage";
+import FeaturesGrid from "@/components/sections/FeaturesGrid";
 import { motion } from "framer-motion";
 import { DollarSign, Users, Flag, CheckCircle, Briefcase, Heart, ShieldCheck, Calendar, ArrowRight, Mail, Phone, MapPin, Facebook, Twitter, Instagram, Linkedin, Vote } from "lucide-react";
 import { AnimatedCounter } from "@/components/ui/AnimatedCounter";
@@ -33,6 +34,8 @@ export default function Home() {
     <main className="min-h-screen bg-white">
       <Navbar />
       <Hero />
+      <CandidateMessage />
+      <FeaturesGrid />
       
       {/* Priorities Section */}
       <section id="issues" className="py-24 bg-white">
