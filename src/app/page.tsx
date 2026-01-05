@@ -5,13 +5,14 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/sections/Hero";
 import DonationBar from "@/components/sections/DonationBar";
 import { motion } from "framer-motion";
-import { DollarSign, Users, Flag, CheckCircle, GraduationCap, Heart, Briefcase, ShieldCheck, Calendar, ArrowRight, Mail, Phone, MapPin, Facebook, Twitter, Instagram, Linkedin } from "lucide-react";
+import { DollarSign, Users, Flag, CheckCircle, Briefcase, Heart, ShieldCheck, Calendar, ArrowRight, Mail, Phone, MapPin, Facebook, Twitter, Instagram, Linkedin, Vote } from "lucide-react";
+import { AnimatedCounter } from "@/components/ui/AnimatedCounter";
 
 const stats = [
-  { icon: <DollarSign className="w-8 h-8 text-primary-blue" />, label: "Dons Collectés", value: "50M$+" },
-  { icon: <Users className="w-8 h-8 text-primary-blue" />, label: "Bénévoles", value: "250K+" },
-  { icon: <Flag className="w-8 h-8 text-primary-blue" />, label: "Missions", value: "1.2K+" },
-  { icon: <CheckCircle className="w-8 h-8 text-primary-blue" />, label: "Projets Réalisés", value: "850+" },
+  { icon: <DollarSign className="w-10 h-10 text-primary-blue" />, label: "Dons Collectés", value: 50000000, suffix: "$" },
+  { icon: <Users className="w-10 h-10 text-primary-blue" />, label: "Bénévoles", value: 250000, suffix: "+" },
+  { icon: <Flag className="w-10 h-10 text-primary-blue" />, label: "Missions", value: 1200, suffix: "+" },
+  { icon: <CheckCircle className="w-10 h-10 text-primary-blue" />, label: "Projets Réalisés", value: 850, suffix: "+" },
 ];
 
 const priorities = [
@@ -36,18 +37,22 @@ export default function Home() {
 
       {/* Stats Section */}
       <section className="py-20 bg-zinc-50 border-y border-zinc-100">
-        <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {stats.map((stat, i) => (
             <motion.div
               key={i}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true }}
               transition={{ delay: i * 0.1 }}
-              className="bg-white p-8 rounded-2xl shadow-sm border border-zinc-100 text-center"
+              className="bg-white p-10 rounded-3xl shadow-xl shadow-zinc-200/50 border border-zinc-100 text-center flex flex-col items-center"
             >
-              <div className="flex justify-center mb-4">{stat.icon}</div>
-              <h3 className="text-4xl font-black text-primary-dark mb-2">{stat.value}</h3>
-              <p className="text-zinc-500 font-medium">{stat.label}</p>
+              <div className="mb-6 bg-zinc-50 p-4 rounded-2xl">{stat.icon}</div>
+              <h3 className="text-4xl font-black text-primary-dark mb-2">
+                <AnimatedCounter value={stat.value} />
+                {stat.suffix}
+              </h3>
+              <p className="text-zinc-500 font-bold uppercase tracking-wider text-sm">{stat.label}</p>
             </motion.div>
           ))}
         </div>
@@ -152,15 +157,23 @@ export default function Home() {
       </section>
 
       {/* Confirm Voting Section */}
-      <section className="py-20 bg-primary-red text-white">
-        <div className="max-w-7xl mx-auto px-6 md:px-12 flex flex-col md:flex-row items-center justify-between gap-8">
-          <div>
-            <h2 className="text-3xl md:text-5xl font-black mb-4">Confirmez votre lieu de vote !</h2>
-            <p className="text-xl text-red-100">Assurez-vous que votre voix soit entendue lors des prochaines élections.</p>
+      <section className="py-24 bg-primary-red text-white relative overflow-hidden">
+        <div className="absolute top-0 left-0 w-full h-full opacity-10 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white via-transparent to-transparent" />
+        <div className="max-w-7xl mx-auto px-6 md:px-12 flex flex-col md:flex-row items-center justify-between gap-12 relative z-10">
+          <div className="text-center md:text-left">
+            <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/20 rounded-full mb-6 text-sm font-bold uppercase tracking-widest">
+              <Vote size={18} /> Voter est un droit
+            </div>
+            <h2 className="text-4xl md:text-6xl font-black mb-6 leading-tight">Confirmez votre <br />lieu de vote !</h2>
+            <p className="text-xl text-red-100 max-w-xl">Assurez-vous que votre voix soit entendue lors des prochaines élections. Vérifiez votre statut d'électeur dès aujourd'hui.</p>
           </div>
-          <button className="bg-white text-primary-red px-12 py-4 rounded-xl font-black text-lg hover:bg-zinc-100 transition-all shadow-xl">
+          <motion.button 
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+            className="bg-white text-primary-red px-16 py-6 rounded-2xl font-black text-2xl hover:bg-zinc-100 transition-all shadow-[0_20px_50px_rgba(220,38,38,0.3)] shrink-0"
+          >
             VÉRIFIER LE STATUT
-          </button>
+          </motion.button>
         </div>
       </section>
 
