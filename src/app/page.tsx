@@ -1,71 +1,75 @@
 "use client";
 
+import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/sections/Hero";
 import DonationBar from "@/components/sections/DonationBar";
 import { motion } from "framer-motion";
-import { DollarSign, Users, Flag, CheckCircle, GraduationCap, Heart, Briefcase, ShieldCheck } from "lucide-react";
+import { DollarSign, Users, Flag, CheckCircle, GraduationCap, Heart, Briefcase, ShieldCheck, Calendar, ArrowRight, Mail, Phone, MapPin, Facebook, Twitter, Instagram, Linkedin } from "lucide-react";
 
 const stats = [
-  { label: "Total Donations", value: "$50M+", icon: DollarSign },
-  { label: "Volunteers", value: "250K+", icon: Users },
-  { label: "Campaigns", value: "1.2K", icon: Flag },
-  { label: "Projects Done", value: "850+", icon: CheckCircle },
+  { icon: <DollarSign className="w-8 h-8 text-primary-blue" />, label: "Total Donations", value: "$50M+" },
+  { icon: <Users className="w-8 h-8 text-primary-blue" />, label: "Volunteers", value: "250K+" },
+  { icon: <Flag className="w-8 h-8 text-primary-blue" />, label: "Campaigns", value: "1.2K+" },
+  { icon: <CheckCircle className="w-8 h-8 text-primary-blue" />, label: "Projects Done", value: "850+" },
 ];
 
 const priorities = [
-  { title: "Economic Empowerment", desc: "Creating sustainable jobs and supporting small businesses through tax incentives.", icon: Briefcase },
-  { title: "Quality Education", desc: "Investing in modern schools and providing fair access to digital learning tools.", icon: GraduationCap },
-  { title: "Healthcare Support", desc: "Ensuring every citizen has access to affordable and high-quality medical services.", icon: Heart },
-  { title: "Social Services", desc: "Protecting the vulnerable and strengthening community support networks.", icon: ShieldCheck },
+  { icon: <Briefcase className="w-10 h-10" />, title: "Economic Empowerment", desc: "Creating sustainable jobs and supporting local businesses for a thriving economy." },
+  { icon: <GraduationCap className="w-10 h-10" />, title: "Quality Education", desc: "Investing in our future by modernizing schools and supporting teachers." },
+  { icon: <Heart className="w-10 h-10" />, title: "Healthcare Support", desc: "Ensuring affordable and accessible medical care for every family in our nation." },
+  { icon: <ShieldCheck className="w-10 h-10" />, title: "Social Services", desc: "Strengthening community bonds and providing safety nets for those in need." },
+];
+
+const blogPosts = [
+  { date: "Oct 24, 2025", title: "New Economic Plan Revealed", image: "Economic Update", excerpt: "Details on how we plan to revitalize the local industrial sector..." },
+  { date: "Oct 20, 2025", title: "Education First Initiative", image: "School Visit", excerpt: "A visit to the community college to discuss vocational training..." },
+  { date: "Oct 15, 2025", title: "Healthcare For All Rally", image: "Rally Photo", excerpt: "Thousands gathered to support the new healthcare policy proposal..." },
 ];
 
 export default function Home() {
   return (
-    <main className="min-h-screen">
+    <main className="min-h-screen bg-white">
       <Navbar />
       <Hero />
       <DonationBar />
 
-      {/* Statistics Section */}
-      <section className="py-24 bg-white">
-        <div className="container mx-auto px-6 grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {stats.map((stat, idx) => (
+      {/* Stats Section */}
+      <section className="py-20 bg-zinc-50 border-y border-zinc-100">
+        <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-2 lg:grid-cols-4 gap-8">
+          {stats.map((stat, i) => (
             <motion.div
-              key={idx}
+              key={i}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: idx * 0.1 }}
-              className="p-8 rounded-xl border border-slate-100 bg-slate-50 hover:bg-white hover:shadow-xl transition-all text-center"
+              transition={{ delay: i * 0.1 }}
+              className="bg-white p-8 rounded-2xl shadow-sm border border-zinc-100 text-center"
             >
-              <stat.icon className="w-12 h-12 text-brand-blue mx-auto mb-4" />
-              <h4 className="text-4xl font-black text-brand-blue-dark mb-2">{stat.value}</h4>
-              <p className="text-slate-500 font-medium">{stat.label}</p>
+              <div className="flex justify-center mb-4">{stat.icon}</div>
+              <h3 className="text-4xl font-black text-primary-dark mb-2">{stat.value}</h3>
+              <p className="text-zinc-500 font-medium">{stat.label}</p>
             </motion.div>
           ))}
         </div>
       </section>
 
       {/* Priorities Section */}
-      <section id="issues" className="py-24 bg-slate-50">
-        <div className="container mx-auto px-6">
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <h2 className="text-4xl font-black text-brand-blue-dark mb-4">Our Main Priorities</h2>
-            <p className="text-slate-600">We are committed to addressing the most pressing challenges of our time with bold solutions.</p>
+      <section id="issues" className="py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-6 md:px-12">
+          <div className="text-center mb-16">
+            <span className="text-primary-blue font-bold uppercase tracking-widest text-sm">What we stand for</span>
+            <h2 className="text-4xl md:text-5xl font-black text-primary-dark mt-4">Our Main Priorities</h2>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {priorities.map((item, idx) => (
+            {priorities.map((item, i) => (
               <motion.div
-                key={idx}
+                key={i}
                 whileHover={{ y: -10 }}
-                className="p-8 bg-white rounded-2xl shadow-sm hover:shadow-2xl transition-all group border-b-4 border-transparent hover:border-brand-blue"
+                className="group p-10 rounded-3xl border border-zinc-100 hover:border-primary-blue hover:bg-blue-50/30 transition-all cursor-default"
               >
-                <div className="w-14 h-14 bg-brand-blue/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-blue group-hover:text-white transition-colors">
-                  <item.icon className="w-8 h-8" />
-                </div>
-                <h3 className="text-xl font-bold mb-4">{item.title}</h3>
-                <p className="text-slate-500 leading-relaxed">{item.desc}</p>
+                <div className="text-primary-blue mb-6 group-hover:scale-110 transition-transform">{item.icon}</div>
+                <h3 className="text-xl font-bold text-primary-dark mb-4">{item.title}</h3>
+                <p className="text-zinc-500 leading-relaxed">{item.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -73,112 +77,133 @@ export default function Home() {
       </section>
 
       {/* About Section */}
-      <section id="about" className="py-24 bg-white overflow-hidden">
-        <div className="container mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
-          <div className="relative">
-            <div className="aspect-[4/5] bg-slate-200 rounded-3xl relative overflow-hidden grayscale">
-               <div className="absolute inset-0 flex items-center justify-center text-slate-400 font-bold text-xl">CANDIDATE PORTRAIT</div>
-            </div>
-            <div className="absolute -bottom-6 -right-6 bg-brand-red p-8 rounded-2xl text-white">
-              <p className="text-3xl font-black">20+</p>
-              <p className="text-sm font-bold uppercase tracking-widest">Years of Service</p>
+      <section id="about" className="py-24 bg-zinc-50">
+        <div className="max-w-7xl mx-auto px-6 md:px-12 grid lg:grid-cols-2 gap-20 items-center">
+          <div className="relative aspect-[4/5] bg-zinc-200 rounded-3xl overflow-hidden shadow-2xl">
+            <div className="absolute inset-0 flex items-center justify-center text-zinc-400 font-bold bg-zinc-300">
+              Candidate Message Image
             </div>
           </div>
           <div>
-            <h2 className="text-4xl font-black text-brand-blue-dark mb-6">A Personal Message from the Candidate</h2>
-            <p className="text-lg text-slate-600 mb-8 leading-relaxed italic">
-              "I believe that leadership is not about being in charge, it's about taking care of those in your charge. Our movement is built on the values of integrity, progress, and unity."
-            </p>
-            <div className="space-y-4 mb-10">
-               <p className="text-slate-600">Together, we can build a nation where every child has the opportunity to succeed, and where no one is left behind in our pursuit of prosperity.</p>
+            <span className="text-primary-red font-bold uppercase tracking-widest text-sm">A Message from the candidate</span>
+            <h2 className="text-4xl md:text-5xl font-black text-primary-dark mt-4 mb-8">Together, We Can Change the Direction of Our Nation.</h2>
+            <div className="space-y-6 text-lg text-zinc-600 leading-relaxed">
+              <p>
+                "My fellow citizens, we stand at a critical crossroads. The decisions we make today will echo for generations. I am running for office not for personal gain, but because I believe in the untapped potential of our communities."
+              </p>
+              <p>
+                "Our platform is built on listening to you—the parents, the workers, the students, and the seniors who make this country great. We have a plan that brings real, measurable results."
+              </p>
             </div>
-            <div className="flex items-center gap-4">
-               <div className="w-12 h-12 rounded-full bg-slate-200" />
-               <div>
-                 <p className="text-xl font-bold text-brand-blue-dark">Mr. Desire</p>
-                 <p className="text-sm text-brand-blue font-bold uppercase tracking-widest">Campaign Candidate</p>
-               </div>
+            <div className="mt-10 pt-10 border-t border-zinc-200">
+              <h4 className="text-2xl font-black text-primary-dark italic">CANDIDATE NAME</h4>
+              <p className="text-primary-blue font-bold mt-1">Movement for Change</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-brand-blue relative">
-        <div className="container mx-auto px-6 text-center text-white relative z-10">
-          <h2 className="text-4xl font-black mb-8">Join us to build a better future</h2>
-          <button className="px-12 py-5 bg-white text-brand-blue font-black rounded-md hover:bg-slate-100 transition-all shadow-xl">
+      <section className="py-24 bg-primary-blue relative overflow-hidden">
+        <div className="absolute top-0 right-0 w-96 h-96 bg-white/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
+        <div className="max-w-4xl mx-auto px-6 text-center relative z-10">
+          <h2 className="text-4xl md:text-6xl font-black text-white mb-8">Join us to build a better future</h2>
+          <p className="text-xl text-blue-100 mb-12">Every hand counts. Every voice matters. Be part of the movement that is reshaping our tomorrow.</p>
+          <button className="bg-white text-primary-blue px-12 py-5 rounded-2xl font-black text-xl hover:bg-zinc-100 transition-all shadow-2xl shadow-blue-900/40">
             BECOME A VOLUNTEER
           </button>
         </div>
-        <div className="absolute inset-0 bg-brand-blue-dark opacity-10 pattern-grid-lg" />
       </section>
 
       {/* Blog Section */}
-      <section id="blog" className="py-24 bg-slate-50">
-        <div className="container mx-auto px-6">
-          <h2 className="text-4xl font-black text-brand-blue-dark mb-16 text-center">Latest News & Updates</h2>
-          <div className="grid md:grid-cols-3 gap-8">
-            {[1, 2, 3].map((i) => (
-              <div key={i} className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all group">
-                <div className="h-56 bg-slate-200 relative grayscale group-hover:grayscale-0 transition-all">
-                   <div className="absolute inset-0 flex items-center justify-center text-slate-400">NEWS IMAGE</div>
+      <section id="blog" className="py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-6 md:px-12">
+          <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+            <div>
+              <span className="text-primary-blue font-bold uppercase tracking-widest text-sm">Updates</span>
+              <h2 className="text-4xl md:text-5xl font-black text-primary-dark mt-4">Latest News & Updates</h2>
+            </div>
+            <button className="flex items-center gap-2 text-primary-blue font-bold hover:underline">
+              View All News <ArrowRight size={20} />
+            </button>
+          </div>
+          <div className="grid md:grid-cols-3 gap-10">
+            {blogPosts.map((post, i) => (
+              <article key={i} className="group cursor-pointer">
+                <div className="aspect-[16/10] bg-zinc-100 rounded-3xl mb-6 overflow-hidden relative">
+                  <div className="absolute inset-0 flex items-center justify-center text-zinc-400 font-bold bg-zinc-200">
+                    {post.image}
+                  </div>
                 </div>
-                <div className="p-8">
-                  <p className="text-sm font-bold text-brand-blue mb-2">OCT 24, 2025</p>
-                  <h3 className="text-xl font-bold mb-4 group-hover:text-brand-blue transition-colors">Our vision for the next decade of progress</h3>
-                  <p className="text-slate-500 mb-6 line-clamp-2">Exploring the key policy initiatives that will drive our economic recovery and social growth.</p>
-                  <button className="text-brand-blue-dark font-black hover:text-brand-blue flex items-center gap-2">
-                    Read More <span className="text-xl">→</span>
-                  </button>
+                <div className="flex items-center gap-3 text-zinc-400 text-sm font-bold mb-3">
+                  <Calendar size={16} /> {post.date}
                 </div>
-              </div>
+                <h3 className="text-2xl font-bold text-primary-dark mb-4 group-hover:text-primary-blue transition-colors">
+                  {post.title}
+                </h3>
+                <p className="text-zinc-500 mb-6 leading-relaxed">{post.excerpt}</p>
+                <span className="font-bold text-primary-blue inline-flex items-center gap-1">
+                  Read More <ArrowRight size={18} />
+                </span>
+              </article>
             ))}
           </div>
         </div>
       </section>
 
       {/* Footer */}
-      <footer className="bg-brand-blue-dark pt-24 pb-12 text-white">
-        <div className="container mx-auto px-6 grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16 border-b border-slate-800 pb-16">
-          <div className="lg:col-span-1">
-            <h3 className="text-2xl font-bold mb-6">MR. DESIRE</h3>
-            <p className="text-slate-400 leading-relaxed mb-8">Building a better future for everyone. Join our movement and make your voice heard in the upcoming election.</p>
-            <div className="flex gap-4">
-               {[1,2,3,4].map(i => <div key={i} className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-brand-blue cursor-pointer transition-colors" />)}
+      <footer id="contact" className="bg-primary-dark pt-24 pb-10 text-white">
+        <div className="max-w-7xl mx-auto px-6 md:px-12">
+          <div className="grid lg:grid-cols-4 gap-16 mb-20">
+            <div className="lg:col-span-2">
+              <Link href="/" className="text-3xl font-black mb-6 block">
+                CANDIDATE<span className="text-primary-blue">2026</span>
+              </Link>
+              <p className="text-zinc-400 text-lg max-w-md mb-8">
+                Building a nation where every voice is heard and every citizen has the opportunity to thrive. Join our movement today.
+              </p>
+              <div className="flex gap-4">
+                {[Facebook, Twitter, Instagram, Linkedin].map((Icon, i) => (
+                  <a key={i} href="#" className="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-primary-blue hover:border-primary-blue transition-all">
+                    <Icon size={20} />
+                  </a>
+                ))}
+              </div>
+            </div>
+            <div>
+              <h4 className="text-xl font-bold mb-8">Quick Links</h4>
+              <ul className="space-y-4 text-zinc-400 font-medium">
+                <li><a href="#about" className="hover:text-white transition-colors">About Us</a></li>
+                <li><a href="#events" className="hover:text-white transition-colors">Events</a></li>
+                <li><a href="#issues" className="hover:text-white transition-colors">Key Issues</a></li>
+                <li><a href="#blog" className="hover:text-white transition-colors">Latest News</a></li>
+                <li><a href="#contact" className="hover:text-white transition-colors">Contact</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4 className="text-xl font-bold mb-8">Contact Us</h4>
+              <ul className="space-y-6 text-zinc-400">
+                <li className="flex items-start gap-4">
+                  <Mail className="text-primary-blue shrink-0" />
+                  <span>contact@candidate2026.com</span>
+                </li>
+                <li className="flex items-start gap-4">
+                  <Phone className="text-primary-blue shrink-0" />
+                  <span>+1 (555) 000-2026</span>
+                </li>
+                <li className="flex items-start gap-4">
+                  <MapPin className="text-primary-blue shrink-0" />
+                  <span>123 Democracy Way, Liberty City, ST 12345</span>
+                </li>
+              </ul>
             </div>
           </div>
-          <div>
-            <h4 className="text-lg font-bold mb-6 uppercase tracking-widest">Quick Links</h4>
-            <ul className="space-y-4 text-slate-400">
-              <li><Link href="#about" className="hover:text-white transition-colors">About</Link></li>
-              <li><Link href="#events" className="hover:text-white transition-colors">Events</Link></li>
-              <li><Link href="#issues" className="hover:text-white transition-colors">Issues</Link></li>
-              <li><Link href="#blog" className="hover:text-white transition-colors">Blog</Link></li>
-            </ul>
-          </div>
-          <div>
-            <h4 className="text-lg font-bold mb-6 uppercase tracking-widest">Contact Info</h4>
-            <ul className="space-y-4 text-slate-400">
-              <li>contact@mrdesire.com</li>
-              <li>+1 (555) 123-4567</li>
-              <li>123 Campaign Blvd, Washington DC</li>
-            </ul>
-          </div>
-          <div>
-            <h4 className="text-lg font-bold mb-6 uppercase tracking-widest">Newsletter</h4>
-            <p className="text-slate-400 mb-6">Would you like to become one of our donors?</p>
-            <div className="flex gap-2">
-              <input type="email" placeholder="Email Address" className="bg-slate-800 border-none rounded-md px-4 py-3 w-full focus:ring-2 focus:ring-brand-blue outline-none" />
-              <button className="bg-brand-red px-6 rounded-md hover:bg-red-700 transition-colors">→</button>
+          <div className="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 text-zinc-500 font-medium">
+            <p>© 2026 Candidate Campaign. All Rights Reserved.</p>
+            <div className="flex gap-8">
+              <a href="#" className="hover:text-white">Privacy Policy</a>
+              <a href="#" className="hover:text-white">Terms of Service</a>
             </div>
-          </div>
-        </div>
-        <div className="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center text-slate-500 text-sm">
-          <p>© 2026 MR. DESIRE Campaign. All Rights Reserved.</p>
-          <div className="flex gap-8 mt-4 md:mt-0">
-             <Link href="#">Privacy Policy</Link>
-             <Link href="#">Terms of Service</Link>
           </div>
         </div>
       </footer>
