@@ -1,0 +1,78 @@
+[00:00:03.807] Server  LOG     ✓ Ready in 2.9s
+[00:00:03.810] Server  WARN    ⚠ Cross origin request detected from 7fe0a2a7-1cf8-4bd1-8a3e-9d4bafd38ae0-00-2hu9zzl3nbefg.worf.replit.dev to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[00:00:04.216] Browser WARN    Image with src "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?q=80&w=2070&auto=format&fit=crop" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height.
+[00:00:04.216] Browser ERROR   unhandledRejection: undefined
+[00:00:04.216] Browser ERROR   unhandledRejection: undefined
+[00:00:05.595] Browser WARN    Image with src "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?q=80&w=2070&auto=format&fit=crop" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height.
+[00:00:05.596] Browser ERROR   unhandledRejection: undefined
+[00:00:05.596] Browser ERROR   unhandledRejection: undefined
+[00:00:06.897] Server  LOG     ○ Compiling / ...
+[00:00:06.957] Browser WARN    Image with src "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?q=80&w=2070&auto=format&fit=crop" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height.
+[00:00:06.957] Browser ERROR   unhandledRejection: undefined
+[00:00:06.957] Browser ERROR   unhandledRejection: undefined
+[00:00:15.089] Server  WARN    ⚠ Cross origin request detected from 127.0.0.1 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[00:00:15.195] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:15.894] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <LoadingBoundary name="/" loading={null}>
+      <HTTPAccessFallbackBoundary notFound={<SegmentViewNode>} forbidden={undefined} unauthorized={undefined}>
+        <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+          <RedirectBoundary>
+            <RedirectErrorBoundary router={{...}}>
+              <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{rsc:<Fragment>, ...}} segmentPath={[...]} ...>
+                <SegmentViewNode type="page" pagePath="page.tsx">
+                  <SegmentTrieNode>
+                  <ClientPageRoot Component={function Home} serverProvidedParams={{...}}>
+                    <Home params={Promise} searchParams={Promise}>
+                      <main className="min-h-scre...">
+                        <Navbar>
+                        <Hero>
+                        <CandidateMessage>
+                        <FeaturesGrid>
+                        <section>
+                        <section>
+                        <section>
+                        <section>
+                        <section>
+                        <section className="py-24 bg-z...">
+                          <div className="max-w-4xl ...">
+                            <h2>
+                            <form className="flex flex-...">
+                              <input
+                                type="email"
+                                placeholder="Votre adresse e-mail"
+                                className="flex-1 px-6 py-4 rounded-xl border border-zinc-200 focus:outline-none focus..."
+-                               style={{caret-color:"transparent"}}
+                              >
+                              ...
+                        ...
+                ...
+              ...
+
+[00:00:15.894] Browser WARN    value.onChange(callback) is deprecated. Switch to value.on("change", callback).
+[00:00:16.294] Browser WARN    Image with src "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1976&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:43.938] Browser WARN    value.onChange(callback) is deprecated. Switch to value.on("change", callback).
+[00:00:43.938] Browser WARN    Image with src "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1976&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:53.687] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:59.805] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:02.519] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:02.519] Browser WARN    value.onChange(callback) is deprecated. Switch to value.on("change", callback).
+[00:01:02.519] Browser WARN    Image with src "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1976&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:01:03.140] Browser WARN    value.onChange(callback) is deprecated. Switch to value.on("change", callback).
+[00:01:03.140] Browser WARN    Image with src "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1976&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:01:04.161] Browser WARN    value.onChange(callback) is deprecated. Switch to value.on("change", callback).
+[00:01:04.161] Browser WARN    Image with src "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1976&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:06:16.279] Browser WARN    value.onChange(callback) is deprecated. Switch to value.on("change", callback).
